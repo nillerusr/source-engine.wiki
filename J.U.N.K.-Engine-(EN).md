@@ -18,7 +18,7 @@ Welcome to the J.U.N.K. wiki!
 - `export CFLAGS="-m32" CPPFLAGS="-m32"` for 64bit system, required for 32bit engine build.
 - After basic configure script dependencies installation run `./autogen.sh && ./configure --enable-custom-modes && make -j$(nproc) && sudo make install`.
 - Now you can continue build engine.
-### Arch Linux
+### Arch Linux and Arch Linux based distros
 #### Required dependencies
 - Install `git python gcc gcc-multilib sdl2 freetype2 fontconfig zlib bzip2 libjpeg libpng curl openal opus lib32-gcc-libs lib32-sdl2 lib32-freetype2 lib32-fontconfig lib32-zlib lib32-bzip2 lib32-libjpeg lib32-libpng lib32-curl lib32-openal lib32-opus`.
 - Follow common build instructions.
