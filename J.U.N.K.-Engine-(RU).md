@@ -38,7 +38,7 @@
 ### FreeBSD
 ##### Зависимости
 - Выполните `pkg ins python sdl2 freetype2 fontconfig curl pkgconf openal-soft jpeg-turbo png`.
-- Следуйте основным инструкциям по сборке.
+- Следуйте общим инструкциям по сборке.
 ### NetBSD
 - TODO
 ### OpenBSD
