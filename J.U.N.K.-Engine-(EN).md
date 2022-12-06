@@ -34,14 +34,19 @@ Welcome to the J.U.N.K. wiki!
 #### Required dependencies
 - Run `brew install sdl2 freetype2 fontconfig pkg-config opus libpng libedit`
 - Follow common build instructions.
-## (Free)BSD
-#### Required dependencies
+## BSD
+### FreeBSD
+##### Required dependencies
 - Use `pkg ins python sdl2 freetype2 fontconfig curl pkgconf openal-soft jpeg-turbo png`.
 - Follow common build instructions.
+### NetBSD
+- TODO
+### OpenBSD
+- TODO
 # Common build instructions (For all OS)
 - Using a WAF build system you need to install python. I've recommend to use Python 3.
 - Run `./waf configure -T BUILDMODE`, where `BUILDMODE` is `release` or `debug`.
-- On Windows you need to use `.\waf.bat` or run waf script with `python3 waf`.
+- On Windows you need to use `.\waf.bat` or run WAF script with `python3 waf`.
 - If waf says something like `/usr/bin/env: 'python': No such file or directory` use `python3 ` prefix before `./waf`.
 - If you need a 64 bit build add `-8` or `--64bits` argument to WAF. **BROKEN ON WINDOWS!!!!**
 ## Android (on Linux)
