@@ -32,12 +32,12 @@
 - Установите инструменты разработки Xcode с помощью команды `xcode-select --install`.
 - Установите [HomeBrew](https://brew.sh/).
 #### Зависимости
-- Высолните `brew install sdl2 freetype2 fontconfig pkg-config opus libpng libedit`
+- Выполните `brew install sdl2 freetype2 fontconfig pkg-config opus libpng libedit`
 - Следуйте основным инструкциям по сборке.
 ## BSD
 ### FreeBSD
 ##### Зависимости
-- Use `pkg ins python sdl2 freetype2 fontconfig curl pkgconf openal-soft jpeg-turbo png`.
+- Выполните `pkg ins python sdl2 freetype2 fontconfig curl pkgconf openal-soft jpeg-turbo png`.
 - Следуйте основным инструкциям по сборке.
 ### NetBSD
 - TODO
