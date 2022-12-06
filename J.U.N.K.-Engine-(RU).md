@@ -21,11 +21,11 @@
 ### Arch Linux и Arch Linux подобные дистрибутивы
 #### Зависимости
 - Установите `git python gcc gcc-multilib sdl2 freetype2 fontconfig zlib bzip2 libjpeg libpng curl openal opus lib32-gcc-libs lib32-sdl2 lib32-freetype2 lib32-fontconfig lib32-zlib lib32-bzip2 lib32-libjpeg lib32-libpng lib32-curl lib32-openal lib32-opus`. # lib32-libedit soso
-- Следуйте основным инструкциям по сборке.
+- Следуйте общим инструкциям по сборке.
 ## Windows
 - Установите MSVC 15.9 и Windows SDK с помощью установщика Visual Studio. Или вы можете установить полную Visual Studio 2017 и использовать MSVC 15.9 оттуда.
 - Установите [Python 3](https://python.org/downloads) и добавьте его в Path.
-- Сборка по какой-то причине работает только в PowerShell. Дальше следуйте основным иструкциям по сборке.
+- Сборка по какой-то причине работает только в PowerShell. Дальше следуйте общей иструкции по сборке.
 ## OSX
 #### Подготовка
 - Установите Xcode из AppStore.
@@ -33,7 +33,7 @@
 - Установите [HomeBrew](https://brew.sh/).
 #### Зависимости
 - Выполните `brew install sdl2 freetype2 fontconfig pkg-config opus libpng libedit`
-- Следуйте основным инструкциям по сборке.
+- Следуйте общим инструкциям по сборке.
 ## BSD
 ### FreeBSD
 ##### Зависимости
@@ -43,7 +43,7 @@
 - TODO
 ### OpenBSD
 - TODO
-# Основные иструкции по сборке (Все OS)
+# Общая иструкция по сборке (Все OS)
 - Для использования системы сборки WAF вам требуется Python. Я рекомендую использовать {ython 3.
 - Выболните `./waf configure -T BUILDMODE`, где `BUILDMODE` это `release` или `debug`.
 - На Windows вы должны использовать `.\waf.bat` или запускать скрипт waf таким образом `python3 waf`.
