@@ -27,7 +27,12 @@ Welcome to the J.U.N.K. wiki!
 - Install [Python 3](https://python.org/downloads) and add it to Path.
 - Build works for some reason only in PowerShell. Next follow common build instructions.
 ## OSX
-- TODO
+#### Preparing
+- Install XCode with `xcode-select --install` command.
+- Install [HomeBrew](https://brew.sh/).
+#### Required dependencies
+- Run `brew install sdl2 freetype2 fontconfig pkg-config opus zlib bzip2 libpng`
+- Follow common build instructions.
 ## (Free)BSD
 - TODO
 # Common build instructions (For all OS)
