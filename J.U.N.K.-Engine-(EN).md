@@ -1,4 +1,4 @@
-Welcome to the junk-engine wiki!
+Welcome to the J.U.N.K. wiki!
 
 # Building instructions:
 ## Linux:
