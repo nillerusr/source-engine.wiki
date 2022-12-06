@@ -8,7 +8,7 @@ Welcome to the J.U.N.K. wiki!
 - Add `i386` architecture to dpkg with `dpkg --add-architecture i386` command.
 - Install `build-essential gcc-multilib g++-multilib pkg-config ccache` packages.
 #### Required dependencies
-- `libsdl2-dev:i386 libfreetype6-dev:i386 libfontconfig1-dev:i386 libopenal-dev:i386 libjpeg-dev:i386 libpng-dev:i386 libcurl4-gnutls-dev:i386 libbz2-dev:i386` for 64bit system.
+- `libsdl2-dev:i386 libfreetype6-dev:i386 libfontconfig1-dev:i386 libopenal-dev:i386 libjpeg-dev:i386 libpng-dev:i386 libcurl4-gnutls-dev:i386 libbz2-dev:i386 libedit-dev:i386` for 64bit system.
 - You can use `libcurl4-openssl-dev` or `libcurl4-nss-dev` instead of `libcurl4-gnutls-dev`.
 ##### OPUS
 - If you want a voice chat support, add `--enable-opus` argument to WAF and follow this instructions.
@@ -32,15 +32,18 @@ Welcome to the J.U.N.K. wiki!
 - Install Xcode build tools with `xcode-select --install` command.
 - Install [HomeBrew](https://brew.sh/).
 #### Required dependencies
-- Run `brew install sdl2 freetype2 fontconfig pkg-config opus libpng`
+- Run `brew install sdl2 freetype2 fontconfig pkg-config opus libpng libedit`
 - Follow common build instructions.
 ## (Free)BSD
-- TODO
+#### Required dependencies
+- Use `pkg ins python sdl2 freetype2 fontconfig curl pkgconf openal-soft jpeg-turbo png`.
+- Follow common build instructions.
 # Common build instructions (For all OS)
 - Using a WAF build system you need to install python. I've recommend to use Python 3.
 - Run `./waf configure -T BUILDMODE`, where `BUILDMODE` is `release` or `debug`.
 - On Windows you need to use `.\waf.bat` or run waf script with `python3 waf`.
 - If waf says something like `/usr/bin/env: 'python': No such file or directory` use `python3 ` prefix before `./waf`.
+- If you need a 64 bit build add `-8` or `--64bits` argument to WAF. **BROKEN ON WINDOWS!!!!**
 ## Android (on Linux)
 ### Preparing
 - Download and extract Android NDK r10e from [here](https://github.com/android/ndk/wiki/Unsupported-Downloads).
