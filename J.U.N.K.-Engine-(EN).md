@@ -28,7 +28,8 @@ Welcome to the J.U.N.K. wiki!
 - Build works for some reason only in PowerShell. Next follow common build instructions.
 ## OSX
 #### Preparing
-- Install XCode with `xcode-select --install` command.
+- Install XCode frop AppStore.
+- Install XCode build tools with `xcode-select --install` command.
 - Install [HomeBrew](https://brew.sh/).
 #### Required dependencies
 - Run `brew install sdl2 freetype2 fontconfig pkg-config opus zlib bzip2 libpng`
