@@ -20,7 +20,7 @@ Welcome to the J.U.N.K. wiki!
 - Now you can continue build engine.
 ### Arch Linux
 #### Required dependencies
-- Install `git python gcc gcc-multilib sdl2 freetype2 fontconfig zlib bzip2 libjpeg libpng curl openal lib32-gcc-libs lib32-sdl2 lib32-freetype2 lib32-fontconfig lib32-zlib lib32-bzip2 lib32-libjpeg lib32-libpng lib32-curl lib32-openal`.
+- Install `git python gcc gcc-multilib sdl2 freetype2 fontconfig zlib bzip2 libjpeg libpng curl openal opus lib32-gcc-libs lib32-sdl2 lib32-freetype2 lib32-fontconfig lib32-zlib lib32-bzip2 lib32-libjpeg lib32-libpng lib32-curl lib32-openal lib32-opus`.
 - Follow common build instructions.
 ## Windows
 - Install MSVC 15.9 and Windows SDK from Visual Studio Installer. Or you can install full version of Visual Studio 2017 and use his MSVC 15.9.
@@ -32,7 +32,7 @@ Welcome to the J.U.N.K. wiki!
 - Install XCode build tools with `xcode-select --install` command.
 - Install [HomeBrew](https://brew.sh/).
 #### Required dependencies
-- Run `brew install sdl2 freetype2 fontconfig pkg-config opus zlib bzip2 libpng`
+- Run `brew install sdl2 freetype2 fontconfig pkg-config opus libpng`
 - Follow common build instructions.
 ## (Free)BSD
 - TODO
