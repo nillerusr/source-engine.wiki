@@ -6,7 +6,7 @@
 #### Подготовка
 - Установите `git` and clone this repository with `git clone --recursive --depth 1` command. Ключ `--recursive` склонирует и проинициализирует модули сразу при клонировании, а ключ `--depth 1` склонирует только один последний известный коммит с ветки.
 - Добавьте архитектуру `i386` в dpkg при помощи команды `dpkg --add-architecture i386`.
-- Install `build-essential gcc-multilib g++-multilib pkg-config ccache` packages.
+- Установите также `build-essential gcc-multilib g++-multilib pkg-config ccache`.
 #### Зависимости
 - `libsdl2-dev:i386 libfreetype6-dev:i386 libfontconfig1-dev:i386 libopenal-dev:i386 libjpeg-dev:i386 libpng-dev:i386 libcurl4-gnutls-dev:i386 libbz2-dev:i386 libedit-dev:i386` для 64-битной системы.
 - Можно использовать также `libcurl4-openssl-dev` или `libcurl4-nss-dev` вместо `libcurl4-gnutls-dev`.
