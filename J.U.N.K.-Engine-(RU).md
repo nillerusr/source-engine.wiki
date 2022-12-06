@@ -22,6 +22,8 @@
 #### Зависимости
 - Установите `git python gcc gcc-multilib sdl2 freetype2 fontconfig zlib bzip2 libjpeg libpng curl openal opus lib32-gcc-libs lib32-sdl2 lib32-freetype2 lib32-fontconfig lib32-zlib lib32-bzip2 lib32-libjpeg lib32-libpng lib32-curl lib32-openal lib32-opus`. # lib32-libedit soso
 - Следуйте общим инструкциям по сборке.
+### gen2
+- https://www.gentoo.org/get-started/
 ## Windows
 - Установите MSVC 15.9 и Windows SDK с помощью установщика Visual Studio. Или вы можете установить полную Visual Studio 2017 и использовать MSVC 15.9 оттуда.
 - Установите [Python 3](https://python.org/downloads) и добавьте его в Path.
