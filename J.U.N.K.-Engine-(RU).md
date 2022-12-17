@@ -4,7 +4,7 @@
 ## Linux:
 ### Ubuntu 18.04 (bionic) / Debian 10 (buster)
 #### Подготовка
-- Установите `git` and clone this repository with `git clone --recursive --depth 1` command. Ключ `--recursive` склонирует и проинициализирует модули сразу при клонировании, а ключ `--depth 1` склонирует только один последний известный коммит с ветки.
+- Установите `git` и склонируйте этот репозиторий с помощью команды `git clone --recursive --depth 1`. Ключ `--recursive` склонирует и проинициализирует модули сразу при клонировании, а ключ `--depth 1` склонирует только один последний известный коммит с ветки.
 - Добавьте архитектуру `i386` в dpkg при помощи команды `dpkg --add-architecture i386`.
 - Установите также `build-essential gcc-multilib g++-multilib pkg-config ccache`.
 #### Зависимости
