@@ -20,7 +20,8 @@
 - Теперь вы можете продолжить сборку движка.
 ### Arch Linux и Arch Linux подобные дистрибутивы
 #### Зависимости
-- Установите `git python gcc gcc-multilib sdl2 freetype2 fontconfig zlib bzip2 libjpeg libpng curl openal opus lib32-gcc-libs lib32-sdl2 lib32-freetype2 lib32-fontconfig lib32-zlib lib32-bzip2 lib32-libjpeg lib32-libpng lib32-curl lib32-openal lib32-opus`. # lib32-libedit soso
+- Установите `git python gcc gcc-multilib sdl2 freetype2 fontconfig zlib bzip2 libjpeg libpng curl openal opus`.
+- Для 32-битной сборки установите `lib32-gcc-libs lib32-sdl2 lib32-freetype2 lib32-fontconfig lib32-zlib lib32-bzip2 lib32-libjpeg lib32-libpng lib32-curl lib32-openal lib32-opus`.
 - Следуйте общим инструкциям по сборке.
 ### gen2
 - https://www.gentoo.org/get-started/
