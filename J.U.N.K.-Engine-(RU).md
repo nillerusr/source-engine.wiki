@@ -42,10 +42,6 @@
 ##### Зависимости
 - Выполните `pkg ins python sdl2 freetype2 fontconfig curl pkgconf openal-soft jpeg-turbo png`.
 - Следуйте общим инструкциям по сборке.
-### NetBSD
-- TODO
-### OpenBSD
-- TODO
 # Общая иструкция по сборке (Все OS)
 - Для использования системы сборки WAF вам требуется Python. Я рекомендую использовать {ython 3.
 - Выболните `./waf configure -T BUILDMODE`, где `BUILDMODE` это `release` или `debug`.
