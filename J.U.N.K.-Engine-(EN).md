@@ -20,7 +20,8 @@ Welcome to the J.U.N.K. wiki!
 - Now you can continue build engine.
 ### Arch Linux and Arch Linux based distros
 #### Required dependencies
-- Install `git python gcc gcc-multilib sdl2 freetype2 fontconfig zlib bzip2 libjpeg libpng curl openal opus lib32-gcc-libs lib32-sdl2 lib32-freetype2 lib32-fontconfig lib32-zlib lib32-bzip2 lib32-libjpeg lib32-libpng lib32-curl lib32-openal lib32-opus`.
+- Install `git python gcc gcc-multilib sdl2 freetype2 fontconfig zlib bzip2 libjpeg libpng curl openal opus`.
+- For 32 bit install `lib32-gcc-libs lib32-sdl2 lib32-freetype2 lib32-fontconfig lib32-zlib lib32-bzip2 lib32-libjpeg lib32-libpng lib32-curl lib32-openal lib32-opus`
 - Follow common build instructions.
 ### gen2
 - https://www.gentoo.org/get-started/
@@ -41,10 +42,6 @@ Welcome to the J.U.N.K. wiki!
 ##### Required dependencies
 - Use `pkg ins python sdl2 freetype2 fontconfig curl pkgconf openal-soft jpeg-turbo png`.
 - Follow common build instructions.
-### NetBSD
-- TODO
-### OpenBSD
-- TODO
 # Common build instructions (For all OS)
 - Using a WAF build system you need to install python. I've recommend to use Python 3.
 - Run `./waf configure -T BUILDMODE`, where `BUILDMODE` is `release` or `debug`.
