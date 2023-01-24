@@ -1,4 +1,4 @@
-Welcome to the J.U.N.K. wiki!
+Welcome to the Source Engine wiki!
 
 # Building instructions:
 ## Linux:
